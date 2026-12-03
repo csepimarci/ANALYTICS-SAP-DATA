@@ -1,0 +1,421 @@
+LIFNR,NAME1,LAND1,ORT01,ERNAM,ERDAT
+0000100000,Alpha Office Kft.,NL,Utrecht,MD_037,2018-07-14
+0000100007,Harbor Facility Sp. z o.o.,NL,Eindhoven,MD_037,2022-10-28
+0000100014,Summit Engineering AG,NL,Amsterdam,MD_040,2023-02-14
+0000100021,Vector Coatings Ltd.,DE,Munich,MD_038,2022-12-21
+0000100028,Quantum Office Ltd.,NL,Amsterdam,MD_037,2020-02-01
+0000100035,Nord Metals B.V.,NL,Utrecht,MD_040,2020-06-20
+0000100042,Apex Supplies Kft.,AT,Graz,MD_039,2020-09-30
+0000100049,Quantum Metals GmbH,HU,Szeged,MD_040,2020-05-12
+0000100056,Metro Pigments Kft.,NL,Utrecht,MD_037,2019-10-20
+0000100063,Nord Industrial GmbH,NL,Rotterdam,MD_037,2022-03-31
+0000100070,Blue Coatings GmbH,DE,Stuttgart,MD_040,2023-04-27
+0000100077,Falcon Engineering S.A.,DE,Cologne,MD_038,2018-09-18
+0000100084,Summit Office Sp. z o.o.,HU,Debrecen,MD_040,2021-05-24
+0000100091,Granite Logistics Sp. z o.o.,NL,Eindhoven,MD_037,2018-10-31
+0000100098,Delta Supplies Sp. z o.o.,DE,Munich,MD_038,2022-09-03
+0000100105,Nord Engineering AG,DE,Frankfurt,MD_040,2020-10-17
+0000100112,Granite Transport Sp. z o.o.,PL,Warsaw,MD_037,2019-04-30
+0000100119,Quantum Office GmbH,HU,Szeged,MD_038,2023-12-26
+0000100126,Vector Office AG,HU,Szeged,MD_038,2022-06-27
+0000100133,Metro Office Sp. z o.o.,PL,Wroclaw,MD_039,2018-03-14
+0000100140,Nord Metals B.V.,DE,Cologne,MD_037,2021-05-02
+0000100147,Prime Metals S.A.,DE,Stuttgart,MD_037,2021-09-01
+0000100154,Prime Logistics Ltd.,DE,Cologne,MD_039,2021-01-28
+0000100161,Blue Metals B.V.,FR,Lille,MD_039,2020-04-15
+0000100168,Pioneer Coatings Kft.,PL,Warsaw,MD_037,2020-04-07
+0000100175,Cobalt IT Solutions B.V.,NL,Amsterdam,MD_037,2019-02-14
+0000100182,Alpha Consulting AG,DE,Cologne,MD_040,2018-02-06
+0000100189,Alpha IT Solutions Sp. z o.o.,HU,Szeged,MD_040,2021-09-17
+0000100196,Falcon Coatings AG,FR,Lille,MD_039,2021-03-24
+0000100203,Metro Chemicals Sp. z o.o.,DE,Munich,MD_037,2023-10-16
+0000100210,Blue Logistics B.V.,DE,Cologne,MD_037,2023-10-10
+0000100217,Alpha Facility Ltd.,DE,Hamburg,MD_039,2018-01-10
+0000100224,Linden Supplies GmbH,DE,Hamburg,MD_040,2023-11-02
+0000100231,Quantum Engineering Kft.,HU,Gyor,MD_037,2020-01-29
+0000100238,Apex Pigments Sp. z o.o.,HU,Szeged,MD_037,2021-04-04
+0000100245,Cobalt Services Ltd.,PL,Krakow,MD_039,2022-06-24
+0000100252,Delta Office B.V.,HU,Szeged,MD_038,2023-08-10
+0000100259,Alpha Metals S.A.,DE,Hamburg,MD_039,2019-03-24
+0000100266,Atlas Supplies Kft.,DE,Frankfurt,MD_038,2019-06-27
+0000100273,Linden Engineering B.V.,PL,Wroclaw,MD_040,2020-12-07
+0000100280,Summit Engineering AG,NL,Rotterdam,MD_038,2021-05-18
+0000100287,Crest Facility B.V.,HU,Debrecen,MD_038,2022-03-11
+0000100294,Prime Coatings Sp. z o.o.,DE,Stuttgart,MD_038,2023-12-18
+0000100301,Summit Metals B.V.,PL,Warsaw,MD_039,2023-01-19
+0000100308,Metro Industrial S.A.,DE,Munich,MD_040,2019-03-26
+0000100315,Granite Facility S.A.,NL,Utrecht,MD_040,2020-05-22
+0000100322,Atlas Industrial Kft.,DE,Stuttgart,MD_040,2018-09-04
+0000100329,Atlas Facility S.A.,AT,Vienna,MD_039,2019-08-22
+0000100336,Summit Facility S.A.,FR,Lille,MD_040,2018-12-28
+0000100343,Linden Industrial Sp. z o.o.,PL,Warsaw,MD_040,2018-12-21
+0000100350,Falcon Office S.A.,HU,Szeged,MD_040,2019-01-23
+0000100357,Vector Services Ltd.,HU,Budapest,MD_039,2018-06-13
+0000100364,Metro Metals AG,FR,Paris,MD_039,2023-02-23
+0000100371,Granite Engineering Ltd.,NL,Eindhoven,MD_039,2020-12-27
+0000100378,Pioneer Supplies Kft.,DE,Cologne,MD_038,2020-04-06
+0000100385,Crest Logistics GmbH,HU,Gyor,MD_038,2021-05-11
+0000100392,Apex Pigments GmbH,DE,Munich,MD_037,2018-03-20
+0000100399,Cobalt Industrial GmbH,NL,Rotterdam,MD_038,2018-10-04
+0000100406,Orbit Logistics Ltd.,PL,Krakow,MD_040,2020-08-10
+0000100413,Orbit Industrial GmbH,AT,Graz,MD_038,2021-11-06
+0000100420,Crest Logistics Ltd.,FR,Lille,MD_039,2018-02-27
+0000100427,Falcon Logistics GmbH,FR,Paris,MD_037,2020-07-14
+0000100434,Vector Chemicals AG,PL,Warsaw,MD_037,2023-12-22
+0000100441,Delta Logistics S.A.,FR,Lyon,MD_037,2022-08-21
+0000100448,Quantum Office Sp. z o.o.,HU,Debrecen,MD_040,2021-04-22
+0000100455,Prime Engineering Kft.,NL,Utrecht,MD_039,2020-12-14
+0000100462,Summit Chemicals Sp. z o.o.,FR,Lille,MD_039,2022-05-25
+0000100469,Nord Supplies Sp. z o.o.,HU,Szeged,MD_038,2023-07-04
+0000100476,Falcon Packaging Ltd.,PL,Krakow,MD_037,2023-05-08
+0000100483,Nord Supplies Ltd.,DE,Frankfurt,MD_040,2023-08-09
+0000100490,Union Pigments GmbH,DE,Frankfurt,MD_037,2023-06-25
+0000100497,Harbor Pigments Kft.,DE,Frankfurt,MD_039,2020-07-11
+0000100504,Atlas Supplies Sp. z o.o.,HU,Budapest,MD_038,2021-06-25
+0000100511,Blue Industrial GmbH,DE,Frankfurt,MD_037,2021-01-03
+0000100518,Cobalt IT Solutions Ltd.,DE,Stuttgart,MD_038,2018-01-05
+0000100525,Pioneer Facility AG,NL,Rotterdam,MD_037,2020-03-16
+0000100532,Union Facility Kft.,HU,Szeged,MD_037,2022-08-06
+0000100539,Summit IT Solutions Sp. z o.o.,NL,Eindhoven,MD_039,2020-07-06
+0000100546,Falcon Chemicals S.A.,HU,Szeged,MD_039,2023-08-10
+0000100553,Granite Transport B.V.,AT,Graz,MD_039,2019-08-19
+0000100560,Quantum Metals GmbH,NL,Eindhoven,MD_037,2022-12-27
+0000100567,Metro IT Solutions AG,HU,Budapest,MD_039,2018-05-19
+0000100574,Prime Transport Kft.,DE,Hamburg,MD_037,2019-02-04
+0000100581,Vector Coatings AG,NL,Utrecht,MD_040,2018-07-15
+0000100588,Harbor Coatings GmbH,HU,Debrecen,MD_037,2018-06-08
+0000100595,Orbit Logistics B.V.,DE,Hamburg,MD_039,2021-06-25
+0000100602,Blue IT Solutions B.V.,HU,Szeged,MD_038,2023-04-22
+0000100609,Metro Logistics AG,HU,Szeged,MD_040,2022-06-11
+0000100616,Blue Facility Ltd.,NL,Eindhoven,MD_038,2021-09-23
+0000100623,Cobalt Consulting Ltd.,NL,Amsterdam,MD_038,2022-01-28
+0000100630,Prime Coatings B.V.,HU,Debrecen,MD_040,2020-09-21
+0000100637,Summit Industrial Kft.,HU,Debrecen,MD_037,2021-09-18
+0000100644,Crest Metals Sp. z o.o.,NL,Eindhoven,MD_039,2023-10-29
+0000100651,Union Metals AG,HU,Debrecen,MD_039,2020-06-14
+0000100658,Blue Office Kft.,HU,Debrecen,MD_039,2022-11-01
+0000100665,Union Facility Sp. z o.o.,FR,Lille,MD_038,2018-01-21
+0000100672,Cobalt IT Solutions Sp. z o.o.,DE,Stuttgart,MD_039,2023-08-12
+0000100679,Alpha Transport S.A.,DE,Stuttgart,MD_037,2020-12-25
+0000100686,Blue Pigments Sp. z o.o.,AT,Graz,MD_040,2018-04-06
+0000100693,Granite Engineering B.V.,HU,Gyor,MD_039,2023-05-14
+0000100700,Cobalt Office Ltd.,HU,Szeged,MD_040,2022-05-02
+0000100707,Summit Packaging GmbH,DE,Frankfurt,MD_039,2022-02-15
+0000100714,Alpha Metals Ltd.,DE,Cologne,MD_039,2018-09-24
+0000100721,Delta Logistics B.V.,DE,Cologne,MD_040,2023-02-24
+0000100728,Delta Supplies Kft.,PL,Warsaw,MD_040,2020-01-11
+0000100735,Quantum Industrial Ltd.,DE,Munich,MD_038,2020-11-21
+0000100742,Apex Services GmbH,DE,Stuttgart,MD_039,2021-11-29
+0000100749,Union Supplies Sp. z o.o.,DE,Frankfurt,MD_038,2021-05-17
+0000100756,Linden Office B.V.,NL,Utrecht,MD_040,2020-06-23
+0000100763,Nord Services B.V.,DE,Hamburg,MD_038,2020-09-23
+0000100770,Pioneer Pigments AG,NL,Eindhoven,MD_039,2023-11-30
+0000100777,Nord Industrial GmbH,DE,Hamburg,MD_038,2020-02-07
+0000100784,Linden Pigments Ltd.,AT,Vienna,MD_040,2022-07-02
+0000100791,Crest Pigments GmbH,HU,Szeged,MD_038,2018-12-22
+0000100798,Union Pigments Ltd.,DE,Munich,MD_039,2018-07-05
+0000100805,Nord Transport Sp. z o.o.,PL,Warsaw,MD_039,2019-11-11
+0000100812,Pioneer Chemicals S.A.,AT,Graz,MD_037,2022-03-17
+0000100819,Union Facility S.A.,AT,Linz,MD_038,2019-11-10
+0000100826,Apex Services AG,NL,Utrecht,MD_039,2018-08-04
+0000100833,Harbor Pigments S.A.,NL,Amsterdam,MD_037,2023-11-13
+0000100840,Metro Consulting AG,DE,Stuttgart,MD_039,2018-09-02
+0000100847,Atlas IT Solutions S.A.,PL,Warsaw,MD_040,2021-01-01
+0000100854,Falcon Consulting Sp. z o.o.,DE,Cologne,MD_037,2021-08-08
+0000100861,Harbor Supplies AG,DE,Hamburg,MD_037,2022-10-15
+0000100868,Quantum Chemicals AG,FR,Lyon,MD_040,2023-08-15
+0000100875,Falcon Industrial S.A.,HU,Szeged,MD_038,2020-04-19
+0000100882,Crest Chemicals AG,NL,Amsterdam,MD_040,2020-08-13
+0000100889,Harbor Metals Sp. z o.o.,PL,Warsaw,MD_040,2018-05-09
+0000100896,Pioneer Packaging GmbH,NL,Utrecht,MD_040,2019-10-13
+0000100903,Granite Consulting GmbH,DE,Munich,AP_014,2020-07-18
+0000100910,Metro Industrial GmbH,FR,Lille,MD_039,2020-10-22
+0000100917,Granite Pigments Sp. z o.o.,DE,Frankfurt,MD_040,2021-09-30
+0000100924,Delta Industrial B.V.,PL,Krakow,MD_040,2019-03-23
+0000100931,Prime Services AG,DE,Stuttgart,MD_040,2023-01-04
+0000100938,Apex Pigments Sp. z o.o.,PL,Krakow,MD_037,2021-05-21
+0000100945,Summit Supplies S.A.,DE,Hamburg,MD_039,2020-12-23
+0000100952,Delta Coatings Sp. z o.o.,FR,Paris,MD_040,2018-11-23
+0000100959,Orbit IT Solutions AG,DE,Frankfurt,MD_038,2022-08-06
+0000100966,Pioneer Engineering GmbH,HU,Budapest,MD_039,2019-11-21
+0000100973,Apex Logistics Sp. z o.o.,HU,Debrecen,MD_039,2018-08-22
+0000100980,Prime Office Ltd.,HU,Gyor,MD_039,2022-07-22
+0000100987,Quantum Facility B.V.,AT,Vienna,MD_040,2020-05-04
+0000100994,Delta Pigments S.A.,DE,Cologne,MD_039,2021-12-12
+0000101001,Orbit Pigments S.A.,NL,Utrecht,MD_038,2022-10-03
+0000101008,Harbor Packaging GmbH,HU,Szeged,MD_039,2022-09-10
+0000101015,Alpha Coatings AG,HU,Debrecen,MD_038,2018-10-08
+0000101022,Metro Services AG,AT,Vienna,MD_037,2019-08-21
+0000101029,Linden Facility Kft.,DE,Hamburg,MD_037,2022-07-20
+0000101036,Pioneer Office AG,HU,Budapest,MD_039,2019-08-05
+0000101043,Granite Engineering AG,HU,Budapest,MD_040,2022-12-03
+0000101050,Prime Facility Ltd.,DE,Stuttgart,MD_040,2019-04-18
+0000101057,Union Services S.A.,NL,Amsterdam,MD_038,2020-10-16
+0000101064,Union Industrial S.A.,DE,Hamburg,MD_039,2020-04-12
+0000101071,Nord Chemicals Ltd.,NL,Eindhoven,MD_037,2020-03-13
+0000101078,Blue Coatings GmbH,PL,Wroclaw,MD_039,2018-11-06
+0000101085,Atlas Engineering S.A.,AT,Vienna,MD_040,2018-01-17
+0000101092,Alpha Chemicals S.A.,DE,Munich,MD_040,2019-07-17
+0000101099,Granite Services Sp. z o.o.,PL,Warsaw,MD_040,2018-06-26
+0000101106,Alpha Engineering GmbH,HU,Szeged,MD_040,2022-08-02
+0000101113,Pioneer Facility GmbH,HU,Gyor,MD_037,2019-03-15
+0000101120,Summit Industrial B.V.,HU,Gyor,MD_039,2019-12-18
+0000101127,Quantum Services S.A.,HU,Szeged,MD_039,2020-06-24
+0000101134,Union IT Solutions S.A.,AT,Vienna,MD_039,2021-10-26
+0000101141,Alpha Chemicals AG,DE,Stuttgart,MD_039,2018-10-25
+0000101148,Delta Transport GmbH,DE,Hamburg,MD_040,2019-09-26
+0000101155,Prime Coatings AG,FR,Paris,MD_038,2023-10-27
+0000101162,Vector Logistics B.V.,DE,Stuttgart,MD_039,2023-03-14
+0000101169,Delta Chemicals S.A.,HU,Debrecen,MD_039,2022-11-15
+0000101176,Granite Office S.A.,HU,Szeged,MD_037,2021-07-13
+0000101183,Crest Pigments Sp. z o.o.,DE,Frankfurt,MD_037,2019-07-12
+0000101190,Apex Industrial Ltd.,DE,Hamburg,MD_038,2021-11-13
+0000101197,Linden Coatings Sp. z o.o.,NL,Rotterdam,MD_038,2023-12-30
+0000101204,Quantum Chemicals GmbH,FR,Lille,MD_037,2021-04-24
+0000101211,Vector Chemicals Ltd.,DE,Frankfurt,MD_038,2019-09-28
+0000101218,Blue Packaging Ltd.,FR,Paris,MD_039,2018-01-17
+0000101225,Pioneer Coatings GmbH,NL,Rotterdam,MD_040,2018-05-02
+0000101232,Blue Supplies Sp. z o.o.,DE,Hamburg,MD_038,2021-09-10
+0000101239,Nord Engineering Sp. z o.o.,AT,Graz,MD_039,2020-01-30
+0000101246,Vector Facility GmbH,NL,Amsterdam,MD_037,2020-06-11
+0000101253,Vector Services Ltd.,NL,Eindhoven,MD_037,2019-11-02
+0000101260,Quantum Metals Sp. z o.o.,HU,Gyor,MD_040,2022-08-19
+0000101267,Summit Transport GmbH,DE,Cologne,MD_040,2022-07-01
+0000101274,Pioneer Engineering Ltd.,NL,Rotterdam,MD_040,2022-05-06
+0000101281,Quantum Coatings GmbH,DE,Munich,MD_037,2021-03-13
+0000101288,Quantum Facility GmbH,NL,Eindhoven,MD_037,2021-03-17
+0000101295,Cobalt Metals AG,NL,Amsterdam,MD_038,2020-11-26
+0000101302,Atlas Engineering Kft.,DE,Hamburg,MD_040,2023-07-12
+0000101309,Linden Facility S.A.,FR,Lyon,MD_038,2018-10-14
+0000101316,Metro Engineering Ltd.,AT,Graz,MD_039,2023-02-08
+0000101323,Summit Chemicals GmbH,AT,Graz,MD_037,2021-01-23
+0000101330,Alpha IT Solutions AG,DE,Stuttgart,MD_037,2022-02-19
+0000101337,Granite Coatings Sp. z o.o.,AT,Linz,MD_038,2019-03-05
+0000101344,Atlas Metals Ltd.,DE,Munich,MD_039,2018-10-21
+0000101351,Summit Industrial Sp. z o.o.,NL,Rotterdam,MD_038,2019-12-25
+0000101358,Apex Logistics S.A.,PL,Warsaw,MD_040,2023-03-22
+0000101365,Quantum Metals Ltd.,NL,Amsterdam,MD_037,2019-03-02
+0000101372,Crest Logistics Sp. z o.o.,DE,Frankfurt,MD_037,2022-02-02
+0000101379,Cobalt Transport B.V.,HU,Debrecen,MD_039,2021-05-21
+0000101386,Alpha Supplies Ltd.,DE,Munich,MD_037,2018-10-02
+0000101393,Linden Metals Sp. z o.o.,HU,Szeged,MD_040,2018-08-25
+0000101400,Union Engineering Sp. z o.o.,HU,Szeged,MD_037,2023-03-02
+0000101407,Quantum Coatings Kft.,FR,Lille,MD_040,2018-01-20
+0000101414,Cobalt Coatings Kft.,FR,Paris,MD_037,2018-11-26
+0000101421,Granite Supplies Sp. z o.o.,NL,Rotterdam,MD_037,2021-10-06
+0000101428,Atlas Transport Sp. z o.o.,HU,Szeged,MD_039,2018-09-07
+0000101435,Quantum Consulting Sp. z o.o.,FR,Lyon,MD_038,2023-05-11
+0000101442,Falcon Metals Kft.,DE,Frankfurt,MD_039,2021-10-30
+0000101449,Quantum Chemicals Ltd.,NL,Eindhoven,MD_037,2020-03-09
+0000101456,Summit Logistics Ltd.,NL,Amsterdam,MD_040,2018-05-26
+0000101463,Union Packaging GmbH,DE,Frankfurt,MD_038,2022-02-16
+0000101470,Vector IT Solutions Ltd.,NL,Utrecht,MD_040,2021-07-03
+0000101477,Blue Logistics S.A.,PL,Krakow,MD_038,2022-02-07
+0000101484,Cobalt Office Kft.,NL,Rotterdam,MD_038,2018-02-20
+0000101491,Harbor Coatings AG,DE,Hamburg,MD_039,2020-10-22
+0000101498,Pioneer Office GmbH,HU,Debrecen,MD_040,2018-10-27
+0000101505,Granite Engineering B.V.,AT,Linz,MD_040,2019-08-26
+0000101512,Orbit Engineering Ltd.,PL,Wroclaw,MD_039,2018-12-17
+0000101519,Quantum Engineering B.V.,FR,Lille,MD_039,2023-09-07
+0000101526,Blue Services AG,HU,Budapest,MD_039,2018-09-16
+0000101533,Granite Office B.V.,DE,Frankfurt,MD_037,2019-06-01
+0000101540,Harbor Office Kft.,DE,Munich,MD_037,2020-04-18
+0000101547,Crest Engineering S.A.,PL,Krakow,MD_039,2020-12-05
+0000101554,Crest Logistics GmbH,NL,Eindhoven,MD_037,2020-01-20
+0000101561,Metro Metals B.V.,FR,Lyon,MD_038,2021-08-28
+0000101568,Metro Engineering Kft.,AT,Vienna,MD_039,2022-08-21
+0000101575,Pioneer Packaging S.A.,DE,Cologne,MD_039,2018-05-20
+0000101582,Prime Services Ltd.,DE,Cologne,MD_039,2019-07-23
+0000101589,Atlas Industrial Ltd.,DE,Cologne,MD_037,2020-11-04
+0000101596,Falcon Services Kft.,FR,Paris,MD_038,2022-11-16
+0000101603,Metro Supplies AG,NL,Utrecht,MD_038,2022-01-01
+0000101610,Alpha Industrial S.A.,AT,Graz,MD_039,2018-12-27
+0000101617,Vector Transport Sp. z o.o.,DE,Cologne,MD_040,2019-11-22
+0000101624,Summit Logistics B.V.,HU,Budapest,MD_038,2019-01-20
+0000101631,Granite Transport B.V.,FR,Paris,MD_040,2023-08-05
+0000101638,Delta Engineering AG,HU,Budapest,MD_040,2019-08-09
+0000101645,Nord Consulting GmbH,NL,Amsterdam,MD_039,2019-06-26
+0000101652,Atlas Logistics B.V.,DE,Munich,MD_038,2022-08-05
+0000101659,Metro Facility GmbH,DE,Munich,MD_037,2023-02-03
+0000101666,Granite IT Solutions Kft.,FR,Lyon,MD_038,2021-09-01
+0000101673,Atlas Transport Kft.,HU,Budapest,MD_037,2021-01-19
+0000101680,Prime Chemicals B.V.,PL,Warsaw,MD_038,2019-11-09
+0000101687,Crest Engineering Kft.,HU,Debrecen,MD_037,2021-02-09
+0000101694,Linden Transport AG,FR,Paris,MD_038,2020-05-10
+0000101701,Harbor Pigments B.V.,DE,Cologne,MD_038,2020-04-13
+0000101708,Falcon Engineering Kft.,HU,Szeged,MD_038,2018-08-15
+0000101715,Summit Logistics Kft.,HU,Debrecen,MD_037,2023-01-30
+0000101722,Nord Facility B.V.,NL,Utrecht,MD_037,2021-02-10
+0000101729,Summit Office AG,DE,Stuttgart,MD_038,2018-02-23
+0000101736,Delta Coatings AG,FR,Paris,MD_039,2023-01-18
+0000101743,Falcon IT Solutions Sp. z o.o.,FR,Lille,MD_037,2020-01-04
+0000101750,Nord Transport B.V.,NL,Utrecht,MD_037,2019-03-03
+0000101757,Orbit Pigments Kft.,PL,Krakow,MD_038,2022-03-19
+0000101764,Summit Pigments Ltd.,PL,Krakow,MD_038,2021-01-14
+0000101771,Cobalt Packaging S.A.,HU,Budapest,MD_038,2020-10-01
+0000101778,Atlas Packaging Sp. z o.o.,DE,Hamburg,MD_039,2019-08-14
+0000101785,Summit Coatings B.V.,DE,Frankfurt,MD_040,2021-07-22
+0000101792,Apex Transport B.V.,DE,Munich,MD_040,2023-10-03
+0000101799,Quantum Industrial Kft.,DE,Frankfurt,MD_037,2020-10-18
+0000101806,Cobalt Facility B.V.,DE,Stuttgart,MD_040,2023-10-31
+0000101813,Atlas Chemicals AG,PL,Warsaw,MD_038,2020-12-25
+0000101820,Orbit Logistics Sp. z o.o.,NL,Utrecht,MD_037,2021-11-04
+0000101827,Quantum Supplies Ltd.,DE,Frankfurt,MD_037,2018-04-24
+0000101834,Union Services Sp. z o.o.,PL,Wroclaw,MD_039,2019-10-12
+0000101841,Atlas Packaging AG,DE,Stuttgart,MD_038,2020-07-09
+0000101848,Atlas Office S.A.,PL,Warsaw,MD_038,2020-09-30
+0000101855,Cobalt Coatings Kft.,PL,Wroclaw,MD_040,2021-10-06
+0000101862,Union Chemicals B.V.,DE,Frankfurt,MD_040,2019-12-31
+0000101869,Delta Consulting Kft.,DE,Hamburg,MD_038,2020-04-28
+0000101876,Prime Chemicals S.A.,FR,Lyon,MD_038,2019-08-15
+0000101883,Blue Pigments AG,HU,Budapest,MD_039,2018-05-28
+0000101890,Cobalt Engineering GmbH,PL,Krakow,MD_037,2018-02-13
+0000101897,Cobalt Services S.A.,DE,Frankfurt,MD_040,2021-10-30
+0000101904,Pioneer IT Solutions B.V.,HU,Debrecen,MD_039,2018-05-13
+0000101911,Falcon Industrial S.A.,DE,Cologne,MD_037,2023-03-31
+0000101918,Granite Transport GmbH,HU,Szeged,MD_039,2019-01-11
+0000101925,Summit Office GmbH,HU,Budapest,MD_038,2018-06-06
+0000101932,Nord Coatings Sp. z o.o.,PL,Warsaw,MD_037,2019-01-27
+0000101939,Apex Metals B.V.,DE,Frankfurt,MD_038,2018-08-17
+0000101946,Cobalt Office AG,DE,Frankfurt,MD_038,2019-11-19
+0000101953,Falcon Consulting Ltd.,DE,Stuttgart,MD_039,2022-01-10
+0000101960,Quantum Pigments Ltd.,HU,Gyor,MD_040,2023-07-01
+0000101967,Alpha Metals Ltd.,DE,Munich,MD_037,2022-10-03
+0000101974,Atlas IT Solutions Ltd.,HU,Gyor,MD_037,2018-09-04
+0000101981,Union Supplies Kft.,FR,Lyon,MD_037,2023-01-25
+0000101988,Linden Logistics AG,DE,Munich,MD_039,2022-09-08
+0000101995,Pioneer Logistics Kft.,DE,Stuttgart,MD_040,2021-10-20
+0000102002,Crest Facility Sp. z o.o.,HU,Debrecen,MD_039,2022-02-12
+0000102009,Vector Packaging AG,DE,Hamburg,MD_038,2020-01-04
+0000102016,Linden Office Kft.,NL,Eindhoven,MD_039,2022-04-11
+0000102023,Blue Coatings B.V.,HU,Szeged,MD_039,2020-09-09
+0000102030,Harbor Consulting Ltd.,DE,Frankfurt,MD_040,2020-10-27
+0000102037,Metro Engineering GmbH,DE,Munich,MD_039,2021-03-04
+0000102044,Crest Engineering Kft.,AT,Linz,MD_039,2018-12-18
+0000102051,Delta Engineering S.A.,HU,Szeged,MD_040,2021-11-08
+0000102058,Crest IT Solutions Kft.,DE,Stuttgart,MD_040,2020-01-10
+0000102065,Falcon IT Solutions B.V.,FR,Lyon,MD_039,2021-09-01
+0000102072,Nord Engineering Kft.,NL,Amsterdam,MD_039,2020-12-08
+0000102079,Pioneer Logistics AG,AT,Linz,MD_040,2019-05-02
+0000102086,Atlas Facility B.V.,NL,Utrecht,MD_039,2021-05-14
+0000102093,Blue Chemicals S.A.,HU,Szeged,MD_037,2018-11-14
+0000102100,Prime Office GmbH,AT,Linz,MD_039,2022-12-16
+0000102107,Atlas Office AG,HU,Gyor,MD_039,2022-08-20
+0000102114,Delta Facility Ltd.,DE,Hamburg,AP_001,2021-12-07
+0000102121,Pioneer Engineering S.A.,PL,Wroclaw,MD_039,2020-01-19
+0000102128,Apex Coatings GmbH,PL,Warsaw,MD_039,2022-01-11
+0000102135,Cobalt Metals GmbH,DE,Stuttgart,MD_040,2023-05-06
+0000102142,Pioneer Packaging AG,NL,Amsterdam,MD_039,2022-12-23
+0000102149,Pioneer Supplies Ltd.,HU,Budapest,MD_037,2019-10-16
+0000102156,Linden Pigments Ltd.,DE,Cologne,MD_040,2023-04-11
+0000102163,Orbit Services Kft.,NL,Eindhoven,MD_037,2021-11-08
+0000102170,Alpha Supplies GmbH,DE,Munich,MD_038,2020-10-26
+0000102177,Nord Engineering AG,DE,Frankfurt,MD_039,2022-11-21
+0000102184,Apex Engineering S.A.,HU,Debrecen,MD_040,2019-02-24
+0000102191,Union Transport Sp. z o.o.,FR,Lille,MD_038,2019-05-03
+0000102198,Harbor Facility AG,DE,Hamburg,MD_039,2020-12-29
+0000102205,Nord Packaging AG,PL,Krakow,MD_039,2018-09-01
+0000102212,Pioneer Industrial S.A.,NL,Amsterdam,MD_038,2018-12-09
+0000102219,Granite Supplies Kft.,AT,Graz,MD_040,2022-10-07
+0000102226,Granite Consulting Sp. z o.o.,HU,Szeged,MD_039,2021-04-29
+0000102233,Summit Logistics B.V.,PL,Warsaw,MD_038,2020-09-28
+0000102240,Falcon Supplies Kft.,NL,Rotterdam,MD_039,2020-10-28
+0000102247,Apex IT Solutions Kft.,DE,Munich,MD_038,2021-10-23
+0000102254,Quantum Office AG,AT,Graz,MD_038,2019-07-06
+0000102261,Quantum Services S.A.,DE,Cologne,MD_037,2021-01-28
+0000102268,Prime Supplies GmbH,DE,Hamburg,MD_040,2023-10-24
+0000102275,Metro Consulting B.V.,DE,Stuttgart,MD_037,2022-07-25
+0000102282,Blue Office S.A.,DE,Stuttgart,MD_040,2023-08-28
+0000102289,Linden Metals Kft.,HU,Budapest,MD_038,2021-08-26
+0000102296,Union Coatings AG,FR,Paris,MD_038,2023-11-22
+0000102303,Crest Logistics AG,DE,Munich,MD_039,2019-12-28
+0000102310,Apex Consulting Ltd.,FR,Lille,MD_040,2020-09-18
+0000102317,Granite Coatings Sp. z o.o.,NL,Amsterdam,MD_039,2019-06-03
+0000102324,Harbor Transport S.A.,DE,Cologne,MD_039,2019-03-24
+0000102331,Pioneer Metals Sp. z o.o.,PL,Wroclaw,MD_040,2021-03-05
+0000102338,Quantum Coatings Ltd.,HU,Szeged,MD_039,2018-11-22
+0000102345,Quantum Facility Sp. z o.o.,DE,Frankfurt,MD_039,2022-01-02
+0000102352,Vector Consulting AG,PL,Wroclaw,MD_039,2018-03-26
+0000102359,Union Coatings Kft.,HU,Debrecen,MD_039,2021-03-10
+0000102366,Blue Metals AG,PL,Krakow,MD_038,2021-10-09
+0000102373,Orbit Logistics S.A.,NL,Rotterdam,MD_039,2021-11-14
+0000102380,Quantum Coatings GmbH,DE,Cologne,MD_038,2022-07-17
+0000102387,Apex Supplies B.V.,HU,Gyor,MD_038,2018-06-23
+0000102394,Cobalt Logistics Sp. z o.o.,DE,Cologne,MD_038,2021-09-06
+0000102401,Apex Services Sp. z o.o.,DE,Frankfurt,MD_037,2021-11-21
+0000102408,Summit IT Solutions Kft.,AT,Vienna,MD_040,2018-06-12
+0000102415,Pioneer Packaging Kft.,HU,Budapest,MD_039,2022-03-14
+0000102422,Orbit Office GmbH,NL,Utrecht,MD_040,2023-04-02
+0000102429,Union Consulting Kft.,DE,Munich,MD_039,2023-05-25
+0000102436,Delta Transport Ltd.,HU,Debrecen,MD_037,2018-04-29
+0000102443,Summit Engineering Kft.,FR,Lille,MD_038,2023-09-13
+0000102450,Pioneer Consulting Ltd.,DE,Cologne,MD_039,2018-10-24
+0000102457,Nord Industrial Ltd.,HU,Szeged,MD_040,2018-04-17
+0000102464,Cobalt Services B.V.,FR,Lyon,MD_037,2021-05-25
+0000102471,Apex Facility Sp. z o.o.,HU,Budapest,MD_039,2018-08-28
+0000102478,Apex Consulting Ltd.,DE,Stuttgart,MD_037,2020-08-14
+0000102485,Pioneer Logistics Sp. z o.o.,HU,Szeged,MD_038,2018-05-13
+0000102492,Prime Engineering Kft.,NL,Utrecht,MD_040,2018-11-16
+0000102499,Metro Pigments AG,DE,Stuttgart,MD_039,2018-07-09
+0000102506,Prime IT Solutions Sp. z o.o.,AT,Graz,MD_039,2023-04-15
+0000102513,Alpha Office GmbH,PL,Wroclaw,MD_037,2020-05-27
+0000102520,Summit Metals S.A.,FR,Lyon,MD_038,2022-04-03
+0000102527,Pioneer Packaging GmbH,DE,Stuttgart,MD_038,2018-09-26
+0000102534,Blue Pigments B.V.,DE,Munich,MD_037,2018-03-03
+0000102541,Summit Supplies Sp. z o.o.,NL,Utrecht,MD_038,2018-04-30
+0000102548,Granite IT Solutions Ltd.,HU,Debrecen,MD_037,2022-10-01
+0000102555,Orbit Services Kft.,NL,Eindhoven,MD_040,2021-06-21
+0000102562,Metro Facility Kft.,DE,Cologne,MD_039,2023-08-26
+0000102569,Vector Pigments Ltd.,PL,Krakow,MD_039,2021-04-26
+0000102576,Nord Facility Ltd.,NL,Rotterdam,MD_037,2021-03-17
+0000102583,Atlas Facility Sp. z o.o.,DE,Hamburg,MD_040,2022-04-18
+0000102590,Pioneer Industrial Kft.,DE,Frankfurt,MD_040,2023-04-01
+0000102597,Summit Industrial B.V.,DE,Hamburg,MD_040,2021-08-24
+0000102604,Metro Packaging Ltd.,NL,Utrecht,MD_039,2022-04-26
+0000102611,Delta Industrial Kft.,HU,Budapest,MD_037,2022-11-08
+0000102618,Metro Industrial AG,DE,Frankfurt,MD_038,2021-07-31
+0000102625,Alpha IT Solutions Kft.,DE,Munich,MD_040,2020-02-25
+0000102632,Harbor Pigments AG,AT,Vienna,MD_038,2022-05-26
+0000102639,Union IT Solutions S.A.,NL,Amsterdam,MD_040,2018-07-14
+0000102646,Cobalt IT Solutions Sp. z o.o.,NL,Rotterdam,MD_037,2020-05-16
+0000102653,Crest Metals GmbH,PL,Krakow,MD_038,2020-07-17
+0000102660,Harbor Services B.V.,PL,Krakow,MD_037,2019-08-26
+0000102667,Pioneer Chemicals Kft.,NL,Rotterdam,MD_038,2020-06-14
+0000102674,Blue Supplies GmbH,HU,Debrecen,MD_038,2023-12-22
+0000102681,Metro IT Solutions Sp. z o.o.,NL,Amsterdam,MD_037,2022-10-06
+0000102688,Quantum Transport Ltd.,AT,Vienna,MD_037,2019-07-05
+0000102695,Orbit Facility Kft.,NL,Eindhoven,MD_040,2019-12-11
+0000102702,Atlas Office GmbH,NL,Eindhoven,MD_038,2023-01-08
+0000102709,Alpha Engineering Sp. z o.o.,HU,Szeged,MD_037,2021-07-16
+0000102716,Granite Metals Sp. z o.o.,HU,Debrecen,MD_039,2021-06-06
+0000102723,Vector Consulting GmbH,HU,Budapest,MD_040,2021-12-13
+0000102730,Summit Office Sp. z o.o.,DE,Stuttgart,MD_037,2023-04-06
+0000102737,Blue IT Solutions Sp. z o.o.,HU,Szeged,MD_040,2019-10-29
+0000102744,Alpha Industrial Sp. z o.o.,HU,Gyor,MD_038,2023-11-10
+0000102751,Linden Pigments GmbH,FR,Paris,MD_040,2020-10-01
+0000102758,Orbit Logistics GmbH,DE,Cologne,MD_039,2020-08-07
+0000102765,Delta Coatings Kft.,PL,Krakow,MD_037,2019-12-23
+0000102772,Alpha Chemicals Kft.,AT,Linz,MD_038,2019-07-07
+0000102779,Alpha Logistics Sp. z o.o.,HU,Budapest,MD_038,2020-12-29
+0000102786,Orbit Coatings AG,DE,Frankfurt,MD_037,2019-11-26
+0000102793,Harbor Metals GmbH,NL,Amsterdam,MD_037,2020-05-26
+0000102800,Falcon Transport S.A.,HU,Debrecen,MD_040,2021-12-12
+0000102807,Linden Facility GmbH,PL,Krakow,MD_037,2022-12-23
+0000102814,Atlas Services B.V.,PL,Krakow,MD_038,2023-09-25
+0000102821,Summit Industrial GmbH,NL,Amsterdam,MD_037,2020-01-12
+0000102828,Prime Metals Sp. z o.o.,NL,Eindhoven,MD_037,2020-02-20
+0000102835,Linden Facility B.V.,PL,Krakow,MD_038,2019-01-29
+0000102842,Union Transport Ltd.,PL,Wroclaw,MD_037,2019-09-05
+0000102849,Pioneer Metals Ltd.,HU,Szeged,MD_040,2018-05-03
+0000102856,Linden Pigments Ltd.,NL,Eindhoven,MD_037,2021-08-06
+0000102863,Blue Transport GmbH,FR,Paris,MD_039,2023-06-17
+0000102870,Harbor Engineering AG,HU,Budapest,MD_040,2019-01-01
+0000102877,Union Engineering S.A.,DE,Hamburg,MD_037,2018-05-08
+0000102884,Blue Consulting GmbH,DE,Munich,MD_038,2018-07-25
+0000102891,Blue Transport AG,HU,Szeged,MD_037,2023-11-14
+0000102898,Nord Transport Ltd.,NL,Amsterdam,MD_037,2018-04-26
+0000102905,Quantum IT Solutions AG,NL,Amsterdam,MD_040,2021-07-28
+0000102912,Cobalt Office Sp. z o.o.,DE,Stuttgart,MD_037,2018-01-02
+0000102919,Delta Metals GmbH,PL,Warsaw,MD_038,2021-09-05
+0000102926,Atlas Pigments GmbH,FR,Lille,MD_037,2020-02-22
+0000102933,Cobalt Engineering Ltd.,DE,Cologne,MD_039,2022-10-16

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Purchase-to-Pay Process &amp; Audit Analytics</title>
+  <meta name="description" content="Process mining and audit analytics on a real SAP purchase-to-pay event log (BPI Challenge 2019) and SAP-style accounts-payable tables.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="inner">
+      <span class="brand">P2P Process &amp; Audit Analytics</span>
+      <nav>
+        <a href="#summary">Summary</a>
+        <a href="#process">Process map</a>
+        <a href="#compliance">Compliance</a>
+        <a href="#where">Where &amp; why</a>
+        <a href="#audit">Audit tests</a>
+        <a href="#method">Method</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Purchase-to-Pay: process mining and audit analytics</h1>
+      <p class="lede">How does purchasing really run at a large company, from purchase order to payment? Where are controls bypassed, and which invoices should an auditor look at first?
+        Part A analyses <b>1.6 million real SAP events</b> from a multinational paints and coatings company. Part B runs classic audit tests on <b>SAP-style accounts-payable tables</b> with known, planted anomalies.</p>
+    </section>
+
+    <!-- =========================== PART A =========================== -->
+    <section class="part" id="summary">
+      <div class="part-head">
+        <h2>A · How purchasing actually runs</h2>
+        <span class="part-tag">Real SAP event log · BPI Challenge 2019</span>
+      </div>
+      <p class="part-sub" id="a-sub"></p>
+
+      <div class="grid g-tiles" id="a-tiles"></div>
+
+      <div class="card" style="margin-top:16px">
+        <div class="card-head"><h3>Key findings</h3></div>
+        <ul class="findings" id="findings"></ul>
+      </div>
+    </section>
+
+    <section class="part" id="process">
+      <div class="part-head"><h2>Explore by item category</h2></div>
+      <p class="part-sub">SAP decides how an item is checked before payment by its <i>item category</i>: a 3-way match (order, goods receipt and invoice must agree), a 2-way match (order and invoice only), or consignment (stock paid only when used). The filter applies to everything in this panel.</p>
+
+      <div class="scoped" id="scoped">
+        <div class="filter-row">
+          <span class="flabel">Item category</span>
+          <div class="seg" id="catFilter" role="group" aria-label="Item category"></div>
+        </div>
+
+        <div class="grid g-3-2">
+          <div class="card">
+            <div class="card-head">
+              <h3>Process map</h3>
+              <div class="legend">
+                <span><i class="key-line" style="border-color:var(--s1)"></i>Forward flow</span>
+                <span><i class="key-line" style="border-color:var(--s2)"></i>Rework (repeat, change, cancel, unblock)</span>
+              </div>
+            </div>
+            <p class="sub">The most common steps, ordered by where they usually happen in a case. Each arc is a step that directly follows another; thicker means more often. Hover a step or an arc for counts and waiting times.</p>
+            <div id="map"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Most common paths (variants)</h3></div>
+            <p class="sub" id="var-sub"></p>
+            <div class="variants" id="variants"></div>
+            <div class="legend" style="margin-top:12px"><span><i class="key-dot" style="background:var(--s2)"></i>Rework step (change, cancel, unblock, delete)</span></div>
+          </div>
+        </div>
+
+        <div class="grid g-2" style="margin-top:16px" id="compliance">
+          <div class="card">
+            <div class="card-head"><h3>Compliance tests</h3></div>
+            <p class="sub">Share of eligible purchase-order items that fail each test. Values are in anonymised euros (see Method).</p>
+            <div class="table-wrap"><table id="tests"></table></div>
+          </div>
+          <div class="card">
+            <div class="card-head">
+              <h3>Cycle times</h3>
+              <div class="legend">
+                <span><i class="key-rect" style="background:var(--s1)"></i>Middle 50% of items</span>
+                <span><i class="key-line" style="border-color:var(--ink)"></i>Median</span>
+                <span><i class="key-line" style="border-color:var(--axis)"></i>Up to 90th percentile</span>
+              </div>
+            </div>
+            <p class="sub">Days between the main milestones (first occurrence of each step).</p>
+            <div id="cycle"></div>
+            <details class="tableview"><summary>Show as table</summary><table id="cycle-table"></table></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" id="where">
+      <div class="part-head"><h2>Where the problems concentrate</h2></div>
+      <p class="part-sub">These views cover all item categories.</p>
+      <div class="grid g-2">
+        <div class="card">
+          <div class="card-head"><h3>After-the-fact purchase orders by spend area</h3></div>
+          <p class="sub">Share of items whose purchase order was created after the vendor's invoice. Spend areas with at least 1,500 items.</p>
+          <div id="spend"></div>
+          <details class="tableview"><summary>Show as table</summary><table id="spend-table"></table></details>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>How long does order-to-payment take?</h3></div>
+          <p class="sub">Number of paid items by end-to-end days, from purchase order to invoice clearing.</p>
+          <div id="hist"></div>
+          <details class="tableview"><summary>Show as table</summary><table id="hist-table"></table></details>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Automation: who performs each step?</h3></div>
+          <p class="sub">Share of events done by batch (system) users. The rest are named user accounts, so the work is manual. Steps with 5,000+ events; vendor-side steps have no internal user.</p>
+          <div class="table-wrap"><table id="auto"></table></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Data quality and cleaning</h3></div>
+          <p class="sub">What was checked before the analysis, and what was done about it.</p>
+          <ul class="dq" id="dq"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================== PART B =========================== -->
+    <section class="part" id="audit">
+      <div class="part-head">
+        <h2>B · Audit tests on SAP accounts-payable tables</h2>
+        <span class="part-tag">Synthetic data · real SAP table structure</span>
+      </div>
+      <p class="part-sub">Invoice-level fraud tests need fields the public event log does not have (bank details, invoice references, entry times), so this part uses a generated dataset. It uses SAP's own table and field names (BKPF, BSEG, LFA1, LFBK, EKKO, PA0009, USR02). Known anomalies were planted, so each test can be scored on what it catches and what it wrongly flags.</p>
+
+      <div class="grid g-tiles-4" id="b-tiles"></div>
+
+      <div class="card" style="margin-top:16px">
+        <div class="card-head"><h3>Test results</h3></div>
+        <p class="sub">"Caught" is the number of planted anomalies the test found. "Precision" is the share of everything it flagged that was a planted anomaly. The rest are false positives an auditor would have to clear, as in a real engagement.</p>
+        <div class="table-wrap"><table id="b-tests"></table></div>
+      </div>
+
+      <div class="grid g-2" style="margin-top:16px">
+        <div class="card">
+          <div class="card-head">
+            <h3>Benford's law: leading digits of invoice amounts</h3>
+          </div>
+          <div class="legend" style="margin-bottom:8px">
+            <span><i class="key-rect" style="background:var(--s1)"></i>All invoices</span>
+            <span><i class="key-rect" style="background:var(--s2)"></i><span id="bf-vendor-name">Flagged vendor</span></span>
+            <span><i class="key-line" style="border-color:var(--ink)"></i>Benford expected</span>
+          </div>
+          <p class="sub" id="bf-sub"></p>
+          <div id="benford"></div>
+          <details class="tableview"><summary>Show as table</summary><table id="benford-table"></table></details>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>When are invoices entered?</h3></div>
+          <p class="sub">Invoices entered by human users, by weekday and hour. Darker is more. Entries at night and at weekends are what the off-hours test picks up.</p>
+          <div id="heat"></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px">
+        <div class="card-head"><h3>Riskiest invoices: where an auditor starts</h3></div>
+        <p class="sub">Each invoice gets a risk score: the weighted sum of the tests it fails, including vendor-level tests and "no purchase order". These are the top 15. The full list is in <code>data/sap/exceptions.csv</code>.</p>
+        <div class="table-wrap"><table id="top"></table></div>
+      </div>
+    </section>
+
+    <section class="part" id="method">
+      <div class="part-head"><h2>Method</h2></div>
+      <div class="grid g-2">
+        <div class="card">
+          <h3>Part A · process mining (real data)</h3>
+          <p class="sub" style="margin-top:6px">BPI Challenge 2019 event log: 251,734 purchase-order items (cases) with 1.6 million events from SAP, covering 2018, from a multinational paints and coatings company in the Netherlands. Published by van Dongen (2019), 4TU.ResearchData, CC BY 4.0.</p>
+          <ul class="small muted" style="padding-left:18px;margin:0;display:grid;gap:4px">
+            <li>The 730 MB XES (XML) file is streamed trace by trace with <code>lxml</code> into two tidy tables (cases, events).</li>
+            <li>Cleaning: cases with impossible timestamps (1948, 2020) are removed. Events keep their recorded order when timestamps tie.</li>
+            <li>Process map = directly-follows graph (which step comes straight after which). Variants = distinct step sequences, with immediate repeats of the same step merged.</li>
+            <li>Compliance tests compare the first timestamp of each milestone per item. Segregation-of-duties tests compare user IDs, ignoring batch users.</li>
+            <li>Monetary values were anonymised by the publisher with a linear transform (0 stays 0). Relative sizes are meaningful; absolute euro amounts are not.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Part B · audit tests (synthetic data)</h3>
+          <p class="sub" style="margin-top:6px">A seeded generator writes 420 vendors, ~9,800 purchase orders and ~12,300 vendor invoices into CSVs with SAP's table and field names. It plants 104 anomalies: duplicates with re-typed references, split invoices just under the 10,000 approval limit, weekend or night postings, invented amounts, vendors sharing an employee's bank account, and a clerk who creates and pays their own vendor.</p>
+          <ul class="small muted" style="padding-left:18px;margin:0;display:grid;gap:4px">
+            <li>Realistic noise is added on purpose: month-end weekend postings, monthly rent at round amounts, and invoices that share an amount by coincidence.</li>
+            <li>Benford test: mean absolute deviation above 0.015 (Nigrini) <i>and</i> a chi-square test with p &lt; 0.001, for vendors with 50 or more invoices.</li>
+            <li>The tests were written knowing what was planted, so high recall is expected. The useful lesson is precision: how much noise each test produces.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>Data: van Dongen, B. (2019). <i>BPI Challenge 2019</i>. 4TU.ResearchData. <a href="https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1">doi:10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1</a> (CC BY 4.0). Part B data is synthetic.</div>
+    <div>Built with Python (pandas, lxml) and plain HTML/SVG/JavaScript, with no chart library. SAP and S/4HANA are trademarks of SAP SE; this is an independent portfolio project.</div>
+  </footer>
+
+  <div id="tip" role="tooltip"></div>
+
+  <script src="data/p2p.js"></script>
+  <script src="data/audit.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

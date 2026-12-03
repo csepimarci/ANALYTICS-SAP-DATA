@@ -1,0 +1,105 @@
+test,key,detail
+vendor_employee_bank,0000100259,bank account of employee 00010061
+vendor_employee_bank,0000101477,bank account of employee 00010102
+vendor_employee_bank,0000102716,bank account of employee 00010143
+sod_vendor_create_and_post,0000100903,created and invoiced by AP_014
+sod_vendor_create_and_post,0000102114,created and invoiced by AP_001
+duplicate_invoice,5100012101,duplicate of 5100004195
+duplicate_invoice,5100012102,duplicate of 5100000931
+duplicate_invoice,5100012103,duplicate of 5100006967
+duplicate_invoice,5100012104,duplicate of 5100011743
+duplicate_invoice,5100012105,duplicate of 5100003952
+duplicate_invoice,5100012106,duplicate of 5100005214
+duplicate_invoice,5100012107,duplicate of 5100003220
+duplicate_invoice,5100012108,duplicate of 5100010069
+duplicate_invoice,5100012109,duplicate of 5100010152
+duplicate_invoice,5100012110,duplicate of 5100010121
+duplicate_invoice,5100012111,duplicate of 5100001267
+duplicate_invoice,5100012112,duplicate of 5100006279
+duplicate_invoice,5100012113,duplicate of 5100004605
+duplicate_invoice,5100012114,duplicate of 5100005055
+duplicate_invoice,5100012115,duplicate of 5100004935
+duplicate_invoice,5100012116,duplicate of 5100008508
+duplicate_invoice,5100012117,duplicate of 5100008158
+duplicate_invoice,5100012118,duplicate of 5100000079
+duplicate_invoice,5100012119,duplicate of 5100010659
+duplicate_invoice,5100012120,duplicate of 5100011442
+duplicate_invoice,5100012121,duplicate of 5100003642
+duplicate_invoice,5100012122,duplicate of 5100006167
+duplicate_invoice,5100012123,duplicate of 5100006974
+duplicate_invoice,5100012124,duplicate of 5100001635
+duplicate_invoice,5100012125,duplicate of 5100009647
+duplicate_invoice,5100012126,duplicate of 5100011447
+duplicate_invoice,5100012127,duplicate of 5100011367
+duplicate_invoice,5100012128,duplicate of 5100009247
+duplicate_invoice,5100012129,duplicate of 5100010989
+duplicate_invoice,5100012130,duplicate of 5100004878
+duplicate_invoice,5100012131,duplicate of 5100007894
+duplicate_invoice,5100012132,duplicate of 5100011217
+duplicate_invoice,5100012133,duplicate of 5100007490
+duplicate_invoice,5100012134,duplicate of 5100001054
+duplicate_invoice,5100012135,duplicate of 5100004003
+duplicate_invoice,5100012136,duplicate of 5100011832
+duplicate_invoice,5100012137,duplicate of 5100004288
+duplicate_invoice,5100012138,duplicate of 5100004278
+duplicate_invoice,5100012139,duplicate of 5100007376
+duplicate_invoice,5100012140,duplicate of 5100000764
+duplicate_invoice,5100012141,duplicate of 5100002049
+duplicate_invoice,5100012142,duplicate of 5100009728
+duplicate_invoice,5100012143,duplicate of 5100004678
+duplicate_invoice,5100012144,duplicate of 5100000591
+duplicate_invoice,5100012145,duplicate of 5100010963
+split_below_limit,5100012146,split purchase at vendor 0000100686
+split_below_limit,5100012147,split purchase at vendor 0000100686
+split_below_limit,5100012148,split purchase at vendor 0000100686
+split_below_limit,5100012149,split purchase at vendor 0000102541
+split_below_limit,5100012150,split purchase at vendor 0000102541
+split_below_limit,5100012151,split purchase at vendor 0000102772
+split_below_limit,5100012152,split purchase at vendor 0000102772
+split_below_limit,5100012153,split purchase at vendor 0000102772
+split_below_limit,5100012154,split purchase at vendor 0000100686
+split_below_limit,5100012155,split purchase at vendor 0000100686
+split_below_limit,5100012156,split purchase at vendor 0000100686
+split_below_limit,5100012157,split purchase at vendor 0000100686
+split_below_limit,5100012158,split purchase at vendor 0000100686
+split_below_limit,5100012159,split purchase at vendor 0000102604
+split_below_limit,5100012160,split purchase at vendor 0000102604
+split_below_limit,5100012161,split purchase at vendor 0000102604
+split_below_limit,5100012162,split purchase at vendor 0000100455
+split_below_limit,5100012163,split purchase at vendor 0000100455
+split_below_limit,5100012164,split purchase at vendor 0000100686
+split_below_limit,5100012165,split purchase at vendor 0000100686
+split_below_limit,5100012166,split purchase at vendor 0000100686
+split_below_limit,5100012167,split purchase at vendor 0000100686
+split_below_limit,5100012168,split purchase at vendor 0000100686
+split_below_limit,5100012169,split purchase at vendor 0000100686
+split_below_limit,5100012170,split purchase at vendor 0000102716
+split_below_limit,5100012171,split purchase at vendor 0000102716
+split_below_limit,5100012172,split purchase at vendor 0000100686
+split_below_limit,5100012173,split purchase at vendor 0000100686
+split_below_limit,5100012174,split purchase at vendor 0000100686
+split_below_limit,5100012175,split purchase at vendor 0000100686
+split_below_limit,5100012176,split purchase at vendor 0000100686
+split_below_limit,5100012177,split purchase at vendor 0000100686
+split_below_limit,5100012178,split purchase at vendor 0000100686
+split_below_limit,5100012179,split purchase at vendor 0000102541
+split_below_limit,5100012180,split purchase at vendor 0000102541
+off_hours_round_no_po,5100012181,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012182,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012183,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012184,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012185,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012186,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012187,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012188,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012189,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012190,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012191,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012192,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012193,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012194,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012195,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012196,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012197,"weekend night, round amount, no PO"
+off_hours_round_no_po,5100012198,"weekend night, round amount, no PO"
+benford_vendor,0000100518,amounts invented by hand
