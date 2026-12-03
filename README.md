@@ -4,7 +4,7 @@ Process mining and audit analytics on **1.6 million real SAP purchase-to-pay eve
 classic fraud and control tests on **SAP-style accounts-payable tables**. Everything ends in one
 interactive dashboard.
 
-**▶ Live dashboard:** https://<your-username>.github.io/p2p-process-audit-analytics/
+**▶ Live dashboard:** `https://<your-username>.github.io/p2p-process-audit-analytics/` *(see "Publish the dashboard" below)*
 
 ![Dashboard summary](docs/img/summary.jpg)
 
@@ -63,7 +63,7 @@ that wasn't one.
 | Round-number amounts (supporting indicator) | BSEG | 63 invoices | n/a | n/a |
 
 Each invoice then gets a **weighted risk score** from the tests it fails, and the ranked list goes
-to `data/sap/exceptions.csv`, the worklist an auditor would start from.
+to [`data/sap/exceptions.csv`](data/sap/exceptions.csv), the worklist an auditor would start from.
 
 *Honest caveat:* the tests were written knowing what was planted, so high recall is expected. The
 interesting part is precision. For example, a naive duplicate check (same vendor and amount) flags
@@ -96,6 +96,11 @@ python -m http.server 8000 --directory docs   # then open http://localhost:8000
 
 The dashboard reads its data from `docs/data/*.js`, which is already committed. Viewing it needs no
 Python, just a browser.
+
+## Publish the dashboard (GitHub Pages)
+
+In the repo: **Settings → Pages → Deploy from a branch → `main` / `/docs` → Save**. After about a minute
+it is live at `https://<your-username>.github.io/p2p-process-audit-analytics/`.
 
 ## Project structure
 
