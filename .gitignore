@@ -1,0 +1,8 @@
+# large inputs and intermediate files: rebuilt by run_all.py
+data/raw/
+data/processed/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.claude/

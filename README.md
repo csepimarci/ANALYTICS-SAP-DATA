@@ -4,7 +4,7 @@ Process mining and audit analytics on **1.6 million real SAP purchase-to-pay eve
 classic fraud and control tests on **SAP-style accounts-payable tables**. Everything ends in one
 interactive dashboard.
 
-**▶ Live dashboard:** `https://<your-username>.github.io/p2p-process-audit-analytics/` *(see "Publish the dashboard" below)*
+**▶ Live dashboard: [csepimarci.github.io/ANALYTICS-SAP-DATA](https://csepimarci.github.io/ANALYTICS-SAP-DATA/)**
 
 ![Dashboard summary](docs/img/summary.jpg)
 
@@ -99,8 +99,8 @@ Python, just a browser.
 
 ## Publish the dashboard (GitHub Pages)
 
-In the repo: **Settings → Pages → Deploy from a branch → `main` / `/docs` → Save**. After about a minute
-it is live at `https://<your-username>.github.io/p2p-process-audit-analytics/`.
+GitHub Pages serves the `docs/` folder (**Settings → Pages → Deploy from a branch → `main` / `/docs`**).
+The live version is at https://csepimarci.github.io/ANALYTICS-SAP-DATA/.
 
 ## Project structure
 
